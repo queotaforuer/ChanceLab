@@ -1,0 +1,15 @@
+.results { padding: 22px clamp(15px, 1.7vw, 25px); min-width: 0; }
+.heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.heading h3 { font-size: 22px; letter-spacing: -.04em; }
+.badge { background: var(--orange-wash); color: var(--orange-ink); padding: 4px 7px; border-radius: 4px; }
+.metrics { display: grid; grid-template-columns: 1fr 1fr; margin-block: 14px; border-block: 1px solid var(--line); }
+.metrics div { padding-block: 9px; }
+.metrics div + div { border-left: 1px solid var(--line); padding-left: 12px; }
+.metrics strong { display: block; font-size: clamp(20px, 2vw, 28px); letter-spacing: -.045em; white-space: nowrap; }
+.results table { border-collapse: collapse; width: 100%; font-size: 12px; font-variant-numeric: tabular-nums; }
+.results th, .results td { padding: 7px 4px; text-align: right; white-space: nowrap; border-bottom: 1px solid var(--line); }
+.results th:first-child { text-align: left; padding-left: 0; }
+.results th:last-child, .results td:last-child { padding-right: 0; }
+.results thead { color: var(--muted); }
+.hint { font-size: 12px; color: var(--muted); margin-top: 12px; }
+.statusBadge { background: var(--blue-wash); color: var(--blue-ink); padding: 4px 7px; border-radius: 4px; }

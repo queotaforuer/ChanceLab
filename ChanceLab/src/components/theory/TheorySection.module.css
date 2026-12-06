@@ -1,0 +1,10 @@
+.theory { margin-top: clamp(40px, 6vw, 84px); padding-block: 18px 28px; border-block: 1px solid var(--line); }
+.theory h2 { font-size: clamp(30px, 4.4vw, 56px); line-height: 1.1; letter-spacing: -.065em; margin-block: 4px 18px; }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); background: var(--line); gap: 1px; border: 1px solid var(--line); }
+.cards article { background: var(--surface); padding: clamp(14px, 2vw, 25px); }
+.cards span { color: var(--blue-ink); }
+.cards h3 { font-size: 18px; line-height: 1.25; letter-spacing: -.025em; margin-block: 6px 7px; }
+.cards p { color: var(--muted); max-width: 44ch; }
+@media (max-width: 690px) { .cards { grid-template-columns: 1fr; } }
+.graphLink { margin-top: 9px; }
+.graphLink a { color: var(--blue-ink); text-decoration: underline; text-underline-offset: 3px; }
